@@ -1,0 +1,16 @@
+/* استخدم أسماء classes محلية فقط */
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.feedback {
+  font-size: 1.2rem;
+  color: #666;
+}
